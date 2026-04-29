@@ -1,0 +1,62 @@
+[
+  {
+    "id": "PAY-7001",
+    "orderId": "ORD-9001",
+    "customer": "Ava Martinez",
+    "amount": 284,
+    "method": "Credit Card",
+    "status": "completed",
+    "date": "2026-04-27T05:25:00.000Z",
+    "reference": "CC-4482"
+  },
+  {
+    "id": "PAY-7002",
+    "orderId": "ORD-9002",
+    "customer": "Priya Raman",
+    "amount": 149,
+    "method": "UPI",
+    "status": "completed",
+    "date": "2026-04-26T12:35:00.000Z",
+    "reference": "UPI-8821"
+  },
+  {
+    "id": "PAY-7003",
+    "orderId": "ORD-9003",
+    "customer": "Liam Walker",
+    "amount": 516,
+    "method": "Bank Transfer",
+    "status": "completed",
+    "date": "2026-04-24T15:05:00.000Z",
+    "reference": "BNK-7311"
+  },
+  {
+    "id": "PAY-7004",
+    "orderId": "ORD-9004",
+    "customer": "Sophia Chen",
+    "amount": 118,
+    "method": "PayPal",
+    "status": "pending",
+    "date": "2026-04-23T10:30:00.000Z",
+    "reference": "PPL-6124"
+  },
+  {
+    "id": "PAY-7005",
+    "orderId": "ORD-9005",
+    "customer": "Noah Johnson",
+    "amount": 89,
+    "method": "Credit Card",
+    "status": "refunded",
+    "date": "2026-04-18T09:00:00.000Z",
+    "reference": "REF-1904"
+  },
+  {
+    "id": "PAY-7006",
+    "orderId": "ORD-9006",
+    "customer": "Ethan Brooks",
+    "amount": 171,
+    "method": "Apple Pay",
+    "status": "failed",
+    "date": "2026-04-25T17:15:00.000Z",
+    "reference": "APL-0091"
+  }
+]

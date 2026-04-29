@@ -1,0 +1,49 @@
+{
+  "overview": {
+    "sales": 128540,
+    "revenue": 98420,
+    "orders": 1846,
+    "customers": 624,
+    "growth": 18.4,
+    "refundRate": 2.1
+  },
+  "revenueTrend": [
+    { "name": "Jan", "revenue": 14200, "orders": 240, "profit": 10240 },
+    { "name": "Feb", "revenue": 16800, "orders": 278, "profit": 11980 },
+    { "name": "Mar", "revenue": 15450, "orders": 252, "profit": 11090 },
+    { "name": "Apr", "revenue": 20100, "orders": 314, "profit": 14580 },
+    { "name": "May", "revenue": 21450, "orders": 340, "profit": 15600 },
+    { "name": "Jun", "revenue": 22800, "orders": 362, "profit": 16750 }
+  ],
+  "salesByCategory": [
+    { "name": "Fashion", "value": 28 },
+    { "name": "Electronics", "value": 22 },
+    { "name": "Beauty", "value": 18 },
+    { "name": "Home Decor", "value": 14 },
+    { "name": "Sports", "value": 11 },
+    { "name": "Furniture", "value": 7 }
+  ],
+  "trafficSources": [
+    { "name": "Organic", "visitors": 4800 },
+    { "name": "Paid Ads", "visitors": 3200 },
+    { "name": "Social", "visitors": 2500 },
+    { "name": "Referral", "visitors": 1700 }
+  ],
+  "deviceBreakdown": [
+    { "name": "Mobile", "value": 56 },
+    { "name": "Desktop", "value": 34 },
+    { "name": "Tablet", "value": 10 }
+  ],
+  "conversionTrend": [
+    { "name": "Week 1", "rate": 2.9 },
+    { "name": "Week 2", "rate": 3.2 },
+    { "name": "Week 3", "rate": 3.8 },
+    { "name": "Week 4", "rate": 4.1 }
+  ],
+  "topProducts": [
+    { "name": "Bloom Skin Ritual Kit", "sales": 317, "revenue": 18703 },
+    { "name": "Aurora Oversized Hoodie", "sales": 284, "revenue": 25276 },
+    { "name": "Nova Running Shoes", "sales": 223, "revenue": 28767 },
+    { "name": "Pulse Wireless Headset", "sales": 196, "revenue": 29204 }
+  ]
+}
